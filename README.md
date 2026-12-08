@@ -2,7 +2,7 @@
 
 An interactive **Excel dashboard** that analyses a full year (2022) of online sales for **Vrinda Store**, an Indian women's and men's ethnic & western apparel retailer. The project turns 31,047 raw order records into a one-page report built from PivotTables, PivotCharts and slicers, so the store owner can see how the business performed and where to focus next year.
 
-![Dashboard](Screenshot_2026-12-08_182714.png)
+https://github.com/shikhasharma250/Excel-Data-Analysis-Project/blob/main/Screenshot%202026-12-08%20182714.png
 
 ---
 
